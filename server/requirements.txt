@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+numpy
+scikit-learn
+pandas
+openai
+python-dotenv
+sqlalchemy
+httpx
+requests
+python-multipart
